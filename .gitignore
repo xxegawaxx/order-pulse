@@ -1,0 +1,16 @@
+# Dependencies (pnpm install で再生成できるためGit管理しない)
+node_modules/
+
+# Build & TypeScript outputs (Step 11 でコンパイル生成される出力物)
+dist/
+*.tsbuildinfo
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment variables (機密情報を含む .env は除外し、見本だけ許可)
+.env
+.env.*
+!.env.example

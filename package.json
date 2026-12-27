@@ -1,0 +1,12 @@
+{
+  "name": "order-pulse",
+  "version": "1.0.0",
+  "description": "Multi-currency & multi-locale simple order and inventory aggregation engine",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "node -e \"JSON.parse(require('node:fs').readFileSync('package.json', 'utf8'))\"",
+    "test": "node -e \"console.log('No tests yet')\""
+  }
+}
